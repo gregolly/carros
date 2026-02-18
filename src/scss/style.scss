@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* No seu style.scss */
+.page-numbers {
+    @apply flex gap-2 justify-center mt-10;
+    li .page-numbers {
+        @apply px-4 py-2 border border-gray-200 rounded-lg hover:bg-primary hover:text-white transition;
+    }
+    li .current {
+        @apply bg-primary text-white border-primary;
+    }
+}
+
+.btn-estoque {
+    width: 281px;
+}
